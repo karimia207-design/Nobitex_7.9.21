@@ -1,0 +1,26 @@
+
+> nobitex-scanner-android@7.9.21 android:prepare
+> node scripts/prepare-android.mjs
+
+
+> nobitex-scanner-android@7.9.21 build:web
+> node scripts/build-web.mjs
+
+Web assets for Android prepared in ./www
+✔ Copying web assets from www to android/app/src/main/assets/public in 29.82ms
+✔ Creating capacitor.config.json in android/app/src/main/assets in 2.08ms
+✔ copy android in 58.87ms
+✔ Updating Android plugins in 1.96ms
+[info] Found 2 Capacitor plugins for android:
+       @capacitor/app@8.1.2
+       @capacitor/local-notifications@8.3.1
+✔ update android in 85.26ms
+[info] Sync finished in 0.196s
+Android project prepared. Use assembleRelease with NOBITEX_ANDROID_KEYSTORE_PATH, or assembleDebug only for temporary testing.
+
+Generated Android configuration:
+45:            android:stopWithTask="false"
+22:        versionCode 7921
+23:        versionName "7.9.21"
+
+No APK or device test in this environment. Capacitor was run with a temporary local shim for missing POSIX user info.

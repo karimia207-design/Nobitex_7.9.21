@@ -1,0 +1,1 @@
+Chromium Headless smoke test: HTTP desktop web app loaded; trafficMode, trafficTotal, trafficSources and tradeJournalBtn were present in rendered DOM. This is not an Android integration test.
